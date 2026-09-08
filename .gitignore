@@ -1,0 +1,6 @@
+/signal
+/signal.exe
+*.exe
+.idea/
+.vs/
+tmp/
